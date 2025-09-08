@@ -17,38 +17,11 @@ A robust, extensible player data management system for Roblox games that handles
 ServerScriptService/
 └── PlayerDataSystem/
     ├── PlayerDetailedDataManager.lua  # Main data management system
-    ├── DataExtensions.lua             # Optional extension utilities
-    └── MainLoader.lua                 # System initialization
 ```
 
 ## 🚀 Quick Start
 
-### Installation
-
-1. Create a folder named `PlayerDataSystem` in `ServerScriptService`
-2. Add the main manager script:
-
-```lua
--- ServerScriptService/PlayerDataSystem/PlayerDetailedDataManager.lua
--- [Paste the complete script from the implementation]
-```
-
-3. Create the initialization script:
-
-```lua
--- ServerScriptService/PlayerDataSystem/MainLoader.lua
-local PlayerDetailedDataManager = require(script.Parent.PlayerDetailedDataManager)
-local dataManager = PlayerDetailedDataManager.new()
-dataManager:Init()
-return dataManager
-```
-
-4. Initialize in your game:
-
-```lua
--- ServerScriptService/Main.lua
-local DataManager = require(game.ServerScriptService.PlayerDataSystem.MainLoader)
-```
+Just put the code in the right places in ServerScriptService
 
 ## 📊 Default Statistics
 
@@ -268,18 +241,6 @@ end
 ## 📝 License
 
 This project is open source and available under the MIT License.
-
-## 🤝 Contributing
-
-1. Fork the project
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## 📞 Support
-
-If you have any questions or issues, please open an issue on GitHub or contact the development team.
 
 ---
 
